@@ -6,6 +6,13 @@
 
 #
 
+## [v.3.26.1204.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612040-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612040-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612040-NasDHSolutions.json)</sup></sup></sub>
+- ✨: QĐ 3556/QĐ-BYT (Phát hành đồng bộ `HospitalServices.exe` kèm `OTH.Entity.dll v.1.26.1204.2`, `OTH.Adapter.dll v.1.26.1204.2`, `OTH.XForms.v.1.0.dll v.1.26.1204.1`, `DH.PublicCLS.dll v.3.26.1204.3`, `DataHelper.dll v.1.26.1204.0`): đồng bộ toàn bộ logic giám định, Check-in, tách chuẩn XML theo ngày mốc hồ sơ (`ResolveQdXmlVersion` / `IsUse3556`), cụm tính tiền trần 6 TLCS, `NhieuMa` (`01;02`, `01;03`, `2;...`) và gói dữ liệu XML1–XML14 / `skss_bmte` theo QĐ 3556/QĐ-BYT.
+- 🐛: Không.
+- ☑: https://i.dh-his.com/hdhiswork/TOLAPTRINH/issues/167
+- 📗: Chạy script cập nhật cấu trúc CSDL QĐ 3556 trong mô tả trước khi bật cấu hình áp dụng QĐ 3556 (`EOptionBHXH`). Mô tả: [Mo-ta-thuc-hien-QD3556-sua-doi-XML130-4750.md](https://github.com/dhhiswork/Mo-ta-he-thong/blob/main/XML130/QD3556/Mo-ta-thuc-hien-QD3556-sua-doi-XML130-4750.md)
+- 📕: Dịch vụ tự động `HospitalServices.exe` giám định và gửi hồ sơ XML 4750/3176/3556 lên cổng BHXH đúng chuẩn QĐ 3556/QĐ-BYT theo ngày mốc từng hồ sơ.
+
 ## [v.3.26.1118.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32611180-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32611180-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32611180-NasDHSolutions.json)</sup></sup></sub>
 - ✨: [HospitalServices] Bổ sung và đồng bộ tính năng ghi nhận người thực hiện, ngày kết quả công khám bảng XML3 theo QĐ 3176/4750 (BV TMĐ TG)
 - 🐛: Đồng bộ cập nhật từ OTH.Entity, OTH.Adapter và OTH.XForms.v.1.0 cho dịch vụ HospitalServices
