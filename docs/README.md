@@ -6,6 +6,13 @@
 
 #
 
+## [v.3.26.1207.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612070-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612070-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612070-NasDHSolutions.json)</sup></sup></sub>
+- ✨: Phát hành đồng bộ `HospitalServices.exe` cùng các bản vá QĐ 3556/4750 (`OTH.Entity`, `OTH.Adapter`).
+- 🐛: Đồng bộ thư viện `OTH.Entity` và `OTH.Adapter` mới nhất theo rà soát QĐ 3556/4750 (`comment-57096`).
+- ☑: https://i.dh-his.com/hdhiswork/TOLAPTRINH/issues/167#issuecomment-57096 (hdhiswork/TOLAPTRINH#167)
+- 📗: Không phát sinh bảng/cột mới. Mô tả: [Mo-ta-thuc-hien-QD3556-sua-doi-XML130-4750.md](https://github.com/dhhiswork/Mo-ta-he-thong/blob/main/XML130/QD3556/Mo-ta-thuc-hien-QD3556-sua-doi-XML130-4750.md)
+- 📕: `HospitalServices.exe` chạy đồng bộ với các DLL QĐ 3556/4750 mới nhất.
+
 ## [v.3.26.1204.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612040-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612040-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612040-NasDHSolutions.json)</sup></sup></sub>
 - ✨: QĐ 3556/QĐ-BYT (Phát hành đồng bộ `HospitalServices.exe` kèm `OTH.Entity.dll v.1.26.1204.2`, `OTH.Adapter.dll v.1.26.1204.2`, `OTH.XForms.v.1.0.dll v.1.26.1204.1`, `DH.PublicCLS.dll v.3.26.1204.3`, `DataHelper.dll v.1.26.1204.0`): đồng bộ toàn bộ logic giám định, Check-in, tách chuẩn XML theo ngày mốc hồ sơ (`ResolveQdXmlVersion` / `IsUse3556`), cụm tính tiền trần 6 TLCS, `NhieuMa` (`01;02`, `01;03`, `2;...`) và gói dữ liệu XML1–XML14 / `skss_bmte` theo QĐ 3556/QĐ-BYT.
 - 🐛: Không.
