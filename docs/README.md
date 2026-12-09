@@ -6,6 +6,13 @@
 
 #
 
+## [v.3.26.1209.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612090-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612090-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612090-NasDHSolutions.json)</sup></sup></sub>
+- ✨: Đồng bộ bộ thư viện QĐ 3556/QĐ-BYT & XML 130-4750 sau PR #508 (`OTH.Entity v1.26.1209.0`, `OTH.Adapter v1.26.1209.1`): cập nhật đầy đủ các chỉnh sửa logic giám định BHYT, tính miễn cùng chi trả theo từng dòng (`MucHuongTheDong3556`), đồng bộ `IsUse3556` và bảo toàn dữ liệu XML 4750/3176/3556.
+- 🐛: Khắc phục nguy cơ sai lệch đối soát chi phí hoặc không đồng bộ thư viện nền `OTH.Entity` / `OTH.Adapter` giữa các phân hệ khi cập nhật QĐ 3556.
+- ☑: https://i.dh-his.com/hdhiswork/TOLAPTRINH/issues/167#issuecomment-58044 (hdhiswork/TOLAPTRINH#167)
+- 📗: Không phát sinh bảng/cột mới tại module EXE. Mô tả: [Mo-ta-thuc-hien-QD3556-sua-doi-XML130-4750.md](https://github.com/dhhiswork/Mo-ta-he-thong/blob/main/XML130/QD3556/Mo-ta-thuc-hien-QD3556-sua-doi-XML130-4750.md)
+- 📕: `HospitalServices.exe`: đồng bộ thư viện nền phục vụ tra cứu/đối soát và tương thích ngược cả 2 chế độ `V_APDUNG_QD3556 = NotUse` và `Use`.
+
 ## [v.3.26.1207.1]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612071-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612071-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalServicesexe%2F32612071-NasDHSolutions.json)</sup></sup></sub>
 - ✨: Build và phát hành đồng bộ `HospitalServices.exe` với bộ thư viện QĐ 3556 mới (`OTH.Entity`, `DH.PublicCLS`, `OTH.Adapter`).
 - 🐛: Không.
